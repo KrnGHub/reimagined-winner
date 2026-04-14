@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAF6F0"/>
+      <stop offset="100%" style="stop-color:#E8D5A8"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C9A96E"/>
+      <stop offset="100%" style="stop-color:#D4A853"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" rx="8" fill="url(#bg)"/>
+  
+  <!-- Border -->
+  <rect x="15" y="15" width="370" height="270" rx="4" fill="none" stroke="#C9A96E" stroke-width="2" stroke-dasharray="8,4"/>
+  <rect x="20" y="20" width="360" height="260" rx="3" fill="none" stroke="#C9A96E" stroke-width="0.5"/>
+  
+  <!-- Header -->
+  <text x="200" y="60" text-anchor="middle" font-family="serif" font-size="14" fill="#6B4226" letter-spacing="4" font-weight="bold">CERTIFICATE OF PARTICIPATION</text>
+  
+  <!-- Decorative line -->
+  <line x1="100" y1="75" x2="300" y2="75" stroke="#C9A96E" stroke-width="1"/>
+  
+  <!-- Text -->
+  <text x="200" y="110" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A8A8A">This is to certify that</text>
+  
+  <text x="200" y="140" text-anchor="middle" font-family="serif" font-size="20" fill="#6B4226" font-weight="bold">Mahalaxmi Paper Product</text>
+  
+  <text x="200" y="170" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A8A8A">has successfully participated in the</text>
+  
+  <text x="200" y="195" text-anchor="middle" font-family="serif" font-size="15" fill="#4A4A4A" font-weight="bold">Gujarat Stationery &amp; Paper Expo</text>
+  
+  <!-- Seal -->
+  <circle cx="200" cy="245" r="25" fill="url(#seal)" opacity="0.9"/>
+  <circle cx="200" cy="245" r="20" fill="none" stroke="#FAF6F0" stroke-width="1"/>
+  <text x="200" y="243" text-anchor="middle" font-family="serif" font-size="8" fill="#FAF6F0" font-weight="bold">CERTIFIED</text>
+  <text x="200" y="253" text-anchor="middle" font-family="serif" font-size="7" fill="#FAF6F0">EXHIBITOR</text>
+</svg>

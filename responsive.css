@@ -1,0 +1,283 @@
+/* ============================================
+   RESPONSIVE — Mobile-first breakpoints
+   ============================================ */
+
+/* === Tablet & Below (992px) === */
+@media (max-width: 992px) {
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: var(--col-warm-white);
+        flex-direction: column;
+        padding: 6rem 2rem 2rem;
+        gap: 1.5rem;
+        box-shadow: var(--shadow-xl);
+        transition: right 0.4s var(--ease-out);
+        z-index: 1000;
+    }
+    .nav-menu.open {
+        right: 0;
+    }
+    .nav-menu a {
+        font-size: var(--text-lg);
+    }
+    .nav-cta {
+        display: none;
+    }
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Overlay when menu open */
+    .nav-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.4);
+        z-index: 999;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+    .nav-overlay.active {
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 85vh;
+    }
+    .hero-content {
+        padding: var(--space-lg);
+    }
+
+    /* Trust */
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-lg);
+    }
+    .trust-item::after {
+        display: none;
+    }
+
+    /* Bento */
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+    .bento-main {
+        grid-row: auto;
+        padding: 2.5rem;
+    }
+
+    /* Products */
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    /* Gallery */
+    .split-gallery {
+        flex-direction: column;
+        gap: var(--space-xl);
+        text-align: center;
+    }
+    .gallery-info {
+        flex: 0 0 100%;
+    }
+    .gallery-grid-right {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+    .gallery-item-wrap:nth-child(even) {
+        transform: translateY(0);
+    }
+    
+    /* Book Container Mobile */
+    .book-container {
+        width: 100vw;
+        height: 60vh;
+    }
+    .book-3d {
+        width: 80%;
+    }
+
+    /* Split layouts */
+    .split-layout,
+    .split-layout.reverse {
+        flex-direction: column;
+        gap: var(--space-2xl);
+    }
+    .iso-container {
+        height: 320px;
+        transform: scale(0.85);
+    }
+
+    /* Why Grid */
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Process */
+    .process-path {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: var(--space-2xl);
+    }
+    .process-step {
+        width: 100%;
+        max-width: 380px;
+    }
+    .step-up, .step-down {
+        transform: none !important;
+    }
+    .process-step.step-up:hover,
+    .process-step.step-down:hover {
+        transform: scale(1.03) !important;
+    }
+    .process-line {
+        width: 2px;
+        height: 25px;
+        max-width: none;
+        background: repeating-linear-gradient(
+            180deg,
+            var(--col-primary) 0, var(--col-primary) 5px,
+            transparent 5px, transparent 10px
+        );
+    }
+
+    /* Export ticket */
+    .export-ticket {
+        flex-direction: column;
+    }
+    .et-divider {
+        width: 100%;
+        height: 0;
+        border-left: none;
+        border-top: 3px dashed var(--col-border);
+    }
+    .et-cutout {
+        left: auto;
+    }
+    .et-cutout-top {
+        top: -18px;
+        left: -18px;
+    }
+    .et-cutout-bot {
+        bottom: -18px;
+        right: -18px;
+        left: auto;
+    }
+
+    /* Contact */
+    .contact-layout {
+        flex-direction: column;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* === Mobile (768px) === */
+@media (max-width: 768px) {
+    .section-padding {
+        padding: var(--space-3xl) 0;
+    }
+    .container {
+        padding: 0 var(--space-lg);
+    }
+
+    h2 {
+        font-size: var(--text-3xl);
+    }
+
+    /* Trust */
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .trust-number {
+        font-size: var(--text-2xl);
+    }
+
+    /* Products */
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery */
+    .gallery-grid-right {
+        grid-template-columns: 1fr;
+    }
+
+    /* Why */
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Form */
+    .form-row-split {
+        flex-direction: column;
+        gap: var(--space-lg);
+    }
+
+    /* Contact form box */
+    .contact-form-box {
+        padding: var(--space-xl);
+    }
+
+    /* Export */
+    .et-left {
+        padding: 2.5rem var(--space-xl);
+    }
+    .et-right {
+        padding: 2.5rem var(--space-xl);
+    }
+
+    /* WhatsApp float */
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+    .whatsapp-float svg {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+/* === Small Mobile (480px) === */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero-subtitle {
+        font-size: var(--text-base);
+    }
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .bento-main {
+        padding: 2rem;
+    }
+
+    .product-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .process-step {
+        padding: 2rem 1.2rem;
+    }
+}
